@@ -8,7 +8,7 @@ cuánta dosis biológica se pierde con la parada y qué cambia al agregar sesion
 </p>
 
 <p align="center">
-<a href="https://github.com/zeka721/Trabajos-publicos/releases/download/compensacion-rt-v1.6.2/compensacion-rt-publica.apk"><b>⬇️ Descargar el APK</b></a> ·
+<a href="https://github.com/zeka721/Trabajos-publicos/raw/main/compensacion-rt/compensacion-rt-publica.apk"><b>⬇️ Descargar el APK</b></a> ·
 Versión 1.6.2 · Android 7.0 o superior · Funciona sin Internet
 </p>
 
@@ -42,7 +42,7 @@ La app muestra los números; la decisión de compensar es del equipo clínico.
 
 ## Instalación
 
-1. En su celular Android, descargue [`compensacion-rt-publica.apk`](https://github.com/zeka721/Trabajos-publicos/releases/download/compensacion-rt-v1.6.2/compensacion-rt-publica.apk).
+1. En su celular Android, descargue [`compensacion-rt-publica.apk`](https://github.com/zeka721/Trabajos-publicos/raw/main/compensacion-rt/compensacion-rt-publica.apk).
 2. Ábralo y, si Android lo pide, permita instalar aplicaciones de esa fuente.
 3. Pulse **Instalar**.
 
