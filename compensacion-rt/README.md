@@ -9,7 +9,7 @@ cuánta dosis biológica se pierde con la parada y qué cambia al agregar sesion
 
 <p align="center">
 <a href="https://github.com/zeka721/Trabajos-publicos/raw/main/compensacion-rt/compensacion-rt-publica.apk"><b>⬇️ Descargar el APK</b></a> ·
-Versión 1.6.2 · Android 7.0 o superior · Funciona sin Internet
+Versión 1.6.3 · Android 7.0 o superior · Funciona sin Internet
 </p>
 
 <p align="center">
